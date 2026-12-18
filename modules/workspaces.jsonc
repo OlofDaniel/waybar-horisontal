@@ -3,10 +3,10 @@
     "format": "<span size='11pt'>{icon}</span>",
     "on-click": "activate",
     "persistent-workspaces": {
-      "*": 5
+      "*": 3
     },
     "format-icons": {
-      "active": "",
+      "active": "<span size='14pt'></span>",
       "default": ""
     }
 

@@ -16,13 +16,13 @@ tooltip {
 }
 
 tooltip label {
-  color: #ffffff;
+  color: #e1eafc;
   padding: 4px 8px;
 }
 
 tooltip > box {
   background-color: #0f1416;
-  color: #ffffff;
+  color: #e1eafc;
   border-radius: 5px;
 }
 
@@ -57,7 +57,7 @@ tooltip > box {
 #bluetooth,
 #network {
   background-color: #0f1416;
-  color: #ffffff;
+  color: #e1eafc;
   border-radius: 20px;
 }
 
@@ -135,6 +135,6 @@ tooltip > box {
 
 .modules-center {
   background-color: #0f1416;
-  color: #ffffff;
+  color: #e1eafc;
   border-radius: 20px;
 }
