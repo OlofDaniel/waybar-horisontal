@@ -1,0 +1,18 @@
+{
+  "layer": "top",
+  "height": 25,
+  "spacing": 8,
+  "margin-top": 5,
+  "include": [
+    "./modules/groups.jsonc",
+    "./modules/workspaces.jsonc",
+    "./modules/connections.jsonc",
+    "./modules/battery.jsonc",
+    "./modules/clock.jsonc",
+    "./modules/audio.jsonc",
+    "./modules/system.jsonc"
+  ],
+  "modules-left": [],
+  "modules-center": ["clock", "group/system", "hyprland/workspaces", "group/audio", "group/connections", "battery"],
+  "modules-right": []
+}

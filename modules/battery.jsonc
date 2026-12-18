@@ -1,0 +1,15 @@
+{
+  "battery": {
+    "interval": 60,
+    "states": {
+      "warning": 20,
+      "critical": 10
+    },
+    "format": "<span size='11pt'>{icon}</span> {capacity}%",
+    "format-charging": "<span size='11pt'>󱐋</span> {capacity}%",
+    "format-plugged": "<span size='11pt'></span> {capacity}%",
+    "format-full": "<span size='11pt'>󱟢</span> {capacity}%",
+    "format-icons": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+    "tooltip-format": "󰥔 {timeTo}"
+  }
+}

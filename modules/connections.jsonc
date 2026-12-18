@@ -1,0 +1,25 @@
+{
+  "network": {
+    "format-wifi": "<span size='11pt'>{icon}</span>",
+    "format-ethernet": "<span size='11pt'>󰈀</span>",
+    "format-linked": "<span size='11pt'>󱕆</span>",
+    "format-disconnected": "<span size='11pt'>󰌙</span>",
+    "format-disabled": "<span size='11pt'></span>",
+    "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+    "tooltip-format-wifi": "{icon} {essid} ({signalStrength}%) {frequency}GHz\n {bandwidthDownBytes}  {bandwidthUpBytes}",
+    "tooltip-format-ethernet": "󰈀 {ifname} Connected\n {bandwidthDownBytes}  {bandwidthUpBytes}",
+    "tooltip-format-disconnected": "Disconnected",
+    "tooltip-format-disabled": "WiFi is off",
+    "tooltip-format-linked": "󱕆 {ifname}"
+  },
+  "bluetooth": {
+		"format": "<span size='11pt'>󰂯</span>",
+		"format-disabled": "<span size='11pt'>󰂲</span>",
+    "format-off": "<span size='11pt'>󰂲</span>",
+		"format-connected": "<span size='11pt'>󰂱</span>",
+		"tooltip-format": "{controller_alias} {status}",
+		"tooltip-format-connected": "󰂱 {num_connections} Connected:\n{device_enumerate}",
+		"tooltip-format-enumerate-connected": " {device_alias}  {device_battery_percentage}%",
+		"on-click": "blueman-manager"
+	}
+}

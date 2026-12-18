@@ -1,0 +1,43 @@
+{
+  "group/connections": {
+    "orientation": "horizontal",
+    "drawer": {
+      "transition-duration": 500,
+      "transition-left-to-right": true,
+       "click-to-reveal": true
+    },
+    "modules": [
+      "network",
+      "bluetooth"
+    ]
+  },
+
+
+  "group/audio": {
+    "orientation": "horizontal",
+    "drawer": {
+      "transition-duration": 500,
+      "transition-left-to-right": true,
+    },
+    "modules": [
+      "pulseaudio",
+      "pulseaudio#microphone",
+      "pulseaudio/slider"
+    ]
+  },
+
+
+  "group/system": {
+    "orientation": "horizontal",
+    "drawer": {
+      "transition-duration": 500,
+      "transition-left-to-right": false,
+       "click-to-reveal": true
+    },
+    "modules": [
+      "temperature",
+      "cpu",
+      "memory"
+    ]
+  }
+}

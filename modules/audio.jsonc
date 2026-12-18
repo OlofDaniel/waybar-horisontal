@@ -1,0 +1,25 @@
+{
+  "pulseaudio": {
+    "format": "<span size='10pt'>{icon}</span>",
+    "format-muted": "<span size='10pt'></span>",
+    "format-icons": {
+      "headphone": "",
+      "headset": "",
+      "hands-free": "",
+      "default": [ "", "", ""]
+    },
+    "on-click": "pavucontrol",
+    "tooltip-format": "Output: {volume}%"
+  },
+  "pulseaudio#microphone": {
+    "format": "<span size='10pt'>{format_source}</span>",
+    "format-source": "",
+    "format-source-muted": "",
+    "on-click": "pavucontrol --tab=4"
+  },
+  "pulseaudio/slider": {
+    "min": 0,
+    "max": 100,
+    "orientation": "horizontal"
+  }
+}

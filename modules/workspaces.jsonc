@@ -1,0 +1,14 @@
+{
+  "hyprland/workspaces": {
+    "format": "<span size='11pt'>{icon}</span>",
+    "on-click": "activate",
+    "persistent-workspaces": {
+      "*": 5
+    },
+    "format-icons": {
+      "active": "",
+      "default": ""
+    }
+
+  }
+}

@@ -1,0 +1,140 @@
+* {
+  font-family: "AdwaitaMono Nerd Font", sans-serif;
+  font-size: 12px;
+  border: none;
+  border-radius: 0px;
+}
+
+window#waybar {
+  background-color: transparent;
+  border: none;
+}
+
+tooltip {
+  background-color: transparent;
+  border: none;
+}
+
+tooltip label {
+  color: #ffffff;
+  padding: 4px 8px;
+}
+
+tooltip > box {
+  background-color: #0f1416;
+  color: #ffffff;
+  border-radius: 5px;
+}
+
+#workspaces {
+  margin: 0 5px;
+  padding: 0 5px;
+  padding-right: 7px;
+  background-color: #0f1416;
+}
+
+#workspaces button {
+  padding: 0 2px;
+  margin: 0 2px;
+  color: #5b6078;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+  color: #89b4fa;
+}
+
+#temperature,
+#cpu,
+#mempry,
+#system,
+#audio,
+#pulseaudio,
+#pulseaudio.microphone,
+#clock,
+#battery,
+#connections,
+#bluetooth,
+#network {
+  background-color: #0f1416;
+  color: #ffffff;
+  border-radius: 20px;
+}
+
+#network {
+  padding-right: 10px;
+  padding-left: 0px;
+  margin: 0 0px;
+}
+
+#bluetooth {
+  padding-right: 10px;
+  padding-left: 5px;
+  margin: 0 0px;
+}
+
+#temperature {
+  padding-left: 5px;
+}
+
+#clock {
+  padding-left: 10px;
+}
+
+#cpu {
+  margin-right: 10px;
+  padding-left: 5px;
+}
+
+#memory {
+  margin-right: 5px;
+}
+
+#pulseaudio.microphone {
+  padding-left: 10px;
+}
+
+#pulseaudio {
+  padding-right: 10px;
+}
+
+#battery {
+  padding-right: 10px;
+}
+
+
+/* Pulseaudio slider */
+
+#pulseaudio-slider {
+	padding: 0px 0;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+#pulseaudio-slider slider {
+	min-height: 0px;
+	min-width: 0px;
+	opacity: 0;
+	background-image: none;
+	border: none;
+	box-shadow: none;
+}
+
+#pulseaudio-slider trough {
+	min-height: 7px;
+	min-width: 70px;
+	border-radius: 99px;
+	background-color: #556c87;
+}
+
+#pulseaudio-slider highlight {
+	min-width: 6px;
+	border-radius: 99px;
+	background-color: #62a0ea;
+}
+
+.modules-center {
+  background-color: #0f1416;
+  color: #ffffff;
+  border-radius: 20px;
+}
